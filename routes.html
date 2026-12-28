@@ -7,10 +7,21 @@
   <meta name="description" content="Explore Kericho County through our clustered routes — Ainamoi, Kipsitet, Bureti, Kipkelion and the Southern Route. Community-led tours designed for a seamless visit.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      <div class="topbar-links">
+        <span>📍 Kericho County, Kenya</span>
+        <a href="tel:+254722801509">📞 +254 722 801 509</a>
+        <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+      </div>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="nav-wrap">
@@ -22,179 +33,221 @@
       </button>
       <ul class="nav-menu">
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="discover.html">Discover Kericho</a></li>
-        <li><a href="routes.html" class="active">Routes</a></li>
-        <li><a href="charges.html">Charges</a></li>
-        <li><a href="news.html">News</a></li>
-        <li><a href="community.html">Community</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-dropdown">
+          <a href="discover.html">Discover Kericho</a>
+          <ul class="dropdown">
+            <li><a href="discover.html#tea-country">Tea Country</a></li>
+            <li><a href="discover.html#cultural-heritage">Cultural Heritage</a></li>
+            <li><a href="discover.html#natural-wonders">Natural Wonders</a></li>
+            <li><a href="discover.html#community-encounters">Community Encounters</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="routes.html" class="active">Tourist Routes</a>
+          <ul class="dropdown">
+            <li><a href="routes.html#ainamoi">Ainamoi Route</a></li>
+            <li><a href="routes.html#kipsitet">Kipsitet Route</a></li>
+            <li><a href="routes.html#bureti">Bureti Route</a></li>
+            <li><a href="routes.html#kipkelion">Kipkelion Route</a></li>
+            <li><a href="routes.html#southern">Southern Route</a></li>
+          </ul>
+        </li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+        <li><a href="blog.html">Blog</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="plan-trip.html" class="nav-cta">Plan Your Trip</a></li>
       </ul>
     </div>
   </header>
 
-  <section class="section section--alt" style="padding:48px 0; text-align:center;">
+  <!-- ROUTE MAP + HOW ROUTES WORK — now the first section -->
+  <section class="section" style="padding-top:72px;">
     <div class="container">
-      <h1>Routes</h1>
-      <p class="lead">Travel in one direction. See more. Spend less time on the road.</p>
+      <div class="split split--top">
+        <div>
+          <img src="images/route-map.jpeg" alt="Map of Kericho County showing ecotourism routes" loading="lazy" style="border-radius:8px; width:100%; height:auto;">
+        </div>
+        <div>
+          <h1>Routes</h1>
+          <p>Travel in one direction. See more. Spend less time on the road.</p>
+          <h2>How Our Routes Work</h2>
+          <p>Kericho is a large county, and its sites are spread across different areas. Rather than send visitors zig-zagging from one end to the other, we've grouped our sites into <strong>five geographic routes</strong> — so you can explore one cluster at a time, in a logical direction.</p>
+          <p>Each route is led by local guides, includes community-run experiences, and can be adapted for half-day, full-day or multi-day visits.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===================== ROUTE MAP ===================== -->
-  <section class="section">
-    <div class="container" style="max-width:1000px;">
-      <img src="images/route-map.jpeg" alt="Map of Kericho County showing ecotourism routes" style="border-radius:8px; width:100%; height:auto;">
-    </div>
-  </section>
-
-  <!-- ===================== HOW ROUTES WORK ===================== -->
-  <section class="section" style="padding-top:0;">
-    <div class="container" style="max-width:900px;">
-      <h2>How Our Routes Work</h2>
-      <p>Kericho is a large county, and its sites are spread across different areas. Rather than send visitors zig-zagging from one end to the other, we've grouped our sites into <strong>five geographic routes</strong> — so you can explore one cluster at a time, in a logical direction.</p>
-      <p>Each route is led by local guides, includes community-run experiences, and can be adapted for half-day, full-day or multi-day visits.</p>
-    </div>
-  </section>
-
-  <!-- ===================== ROUTE 1 — AINAMOI ===================== -->
+  <!-- ROUTE SUMMARY CARDS — at-a-glance before the detail rows -->
   <section class="section section--alt">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center; gap:60px;">
+      <div class="section-head" style="margin-bottom:24px;">
+        <h2>Five Routes at a Glance</h2>
+      </div>
+      <div class="summary-grid">
+        <a href="#ainamoi" class="summary-card" style="text-decoration:none;">
+          <h3>Ainamoi Route</h3>
+          <p>Tea estates, Reresik Cave, viewpoints and cultural sites near town. Half-day to full-day.</p>
+        </a>
+        <a href="#kipsitet" class="summary-card" style="text-decoration:none;">
+          <h3>Kipsitet Route</h3>
+          <p>Cultural heritage, local markets and community projects. Half-day.</p>
+        </a>
+        <a href="#bureti" class="summary-card" style="text-decoration:none;">
+          <h3>Bureti Route</h3>
+          <p>Waterfalls, southern landscapes and quiet village paths. Full-day.</p>
+        </a>
+        <a href="#kipkelion" class="summary-card" style="text-decoration:none;">
+          <h3>Kipkelion Route</h3>
+          <p>Historic sites, coffee farms and highland scenery. Full-day.</p>
+        </a>
+        <a href="#southern" class="summary-card" style="text-decoration:none;">
+          <h3>Southern Route</h3>
+          <p>Natural sites and community-run experiences in the south. Full-day or multi-day.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTE 1 — AINAMOI -->
+  <section class="section" id="ainamoi">
+    <div class="container">
+      <div class="split split--top">
         <div>
-          <img src="images/ainamoi.jfif" alt="Ainamoi Route, Kericho County" style="border-radius:8px; width:100%; height:auto;">
+          <img src="images/ainamoi.jfif" alt="Ainamoi Route, Kericho County" loading="lazy" style="border-radius:8px; width:100%; height:auto;">
         </div>
         <div>
           <h2>Ainamoi Route</h2>
           <p><strong>Best for:</strong> First-time visitors, tea lovers, half-day trips</p>
           <h3>Highlights</h3>
-          <ul style="padding-left:20px;">
+          <ul class="list-cards">
             <li>Tea estate visits and factory tours</li>
             <li>Reresik Cave and Waterfall (subject to safety assessment)</li>
             <li>Viewpoints over Kericho town and the surrounding highlands</li>
             <li>Cultural sites and local markets</li>
           </ul>
-          <p><strong>Duration:</strong> Half-day to full-day</p>
+          <p style="margin-top:16px;"><strong>Duration:</strong> Half-day to full-day</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== ROUTE 2 — KIPSITET ===================== -->
-  <section class="section">
+  <!-- ROUTE 2 — KIPSITET -->
+  <section class="section section--alt" id="kipsitet">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center; gap:60px;">
+      <div class="split split--top split--reverse">
+        <div>
+          <img src="images/kipsitet.jfif" alt="Kipsitet Route, Kericho County" loading="lazy" style="border-radius:8px; width:100%; height:auto;">
+        </div>
         <div>
           <h2>Kipsitet Route</h2>
           <p><strong>Best for:</strong> Cultural heritage, community visits</p>
           <h3>Highlights</h3>
-          <ul style="padding-left:20px;">
+          <ul class="list-cards">
             <li>Cultural heritage sites and Kipsigis traditions</li>
             <li>Local markets and craft workshops</li>
             <li>Community self-help group visits</li>
           </ul>
-          <p><strong>Duration:</strong> Half-day</p>
-        </div>
-        <div>
-          <img src="images/kipsitet.jfif" alt="Kipsitet Route, Kericho County" style="border-radius:8px; width:100%; height:auto;">
+          <p style="margin-top:16px;"><strong>Duration:</strong> Half-day</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== ROUTE 3 — BURETI ===================== -->
-  <section class="section section--alt">
+  <!-- ROUTE 3 — BURETI -->
+  <section class="section" id="bureti">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center; gap:60px;">
+      <div class="split split--top">
         <div>
-          <img src="images/bureti.jfif" alt="Bureti Route, Kericho County" style="border-radius:8px; width:100%; height:auto;">
+          <img src="images/bureti.jfif" alt="Bureti Route, Kericho County" loading="lazy" style="border-radius:8px; width:100%; height:auto;">
         </div>
         <div>
           <h2>Bureti Route</h2>
           <p><strong>Best for:</strong> Nature lovers, waterfall seekers, southern exploration</p>
           <h3>Highlights</h3>
-          <ul style="padding-left:20px;">
+          <ul class="list-cards">
             <li>Bureti Waterfall (under assessment)</li>
             <li>Southern landscapes and quiet village paths</li>
             <li>Community-run experiences</li>
           </ul>
-          <p><strong>Duration:</strong> Full-day</p>
+          <p style="margin-top:16px;"><strong>Duration:</strong> Full-day</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== ROUTE 4 — KIPKELION ===================== -->
-  <section class="section">
+  <!-- ROUTE 4 — KIPKELION -->
+  <section class="section section--alt" id="kipkelion">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center; gap:60px;">
+      <div class="split split--top split--reverse">
+        <div>
+          <img src="images/kipkelion.jfif" alt="Kipkelion Route, Kericho County" loading="lazy" style="border-radius:8px; width:100%; height:auto;">
+        </div>
         <div>
           <h2>Kipkelion Route</h2>
           <p><strong>Best for:</strong> History, coffee, highland scenery</p>
           <h3>Highlights</h3>
-          <ul style="padding-left:20px;">
+          <ul class="list-cards">
             <li>Historic sites and colonial-era landmarks</li>
             <li>Coffee farm visits</li>
             <li>Kipkelion East Waterfall (being documented)</li>
             <li>Highland views and forest edges</li>
           </ul>
-          <p><strong>Duration:</strong> Full-day</p>
-        </div>
-        <div>
-          <img src="images/kipkelion.jfif" alt="Kipkelion Route, Kericho County" style="border-radius:8px; width:100%; height:auto;">
+          <p style="margin-top:16px;"><strong>Duration:</strong> Full-day</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== ROUTE 5 — SOUTHERN ===================== -->
-  <section class="section section--alt">
+  <!-- ROUTE 5 — SOUTHERN -->
+  <section class="section" id="southern">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center; gap:60px;">
+      <div class="split split--top">
         <div>
-          <img src="images/southern.jfif" alt="Southern Route, Kericho County" style="border-radius:8px; width:100%; height:auto;">
+          <img src="images/southern.jfif" alt="Southern Route, Kericho County" loading="lazy" style="border-radius:8px; width:100%; height:auto;">
         </div>
         <div>
           <h2>Southern Route</h2>
           <p><strong>Best for:</strong> Off-the-beaten-path travel, longer stays</p>
           <h3>Highlights</h3>
-          <ul style="padding-left:20px;">
+          <ul class="list-cards">
             <li>Natural sites including waterfalls</li>
             <li>Community-run experiences</li>
             <li>Quieter routes away from the main town</li>
           </ul>
-          <p><strong>Duration:</strong> Full-day or multi-day</p>
+          <p style="margin-top:16px;"><strong>Duration:</strong> Full-day or multi-day</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== BUILD YOUR ROUTE ===================== -->
-  <section class="section">
-    <div class="container" style="max-width:900px; text-align:center;">
-      <h2>We'll Build Your Route With You</h2>
-      <p>Every visitor is different. Some want a quick half-day tea experience. Others want to spend three days exploring caves, culture and community projects.</p>
-      <p>Tell us what you're interested in, how much time you have, and how many people are travelling — and we'll design a route that works.</p>
-      <a href="contact.html" class="btn btn-primary" style="margin-top:20px;">Request a Custom Route</a>
-    </div>
-  </section>
-
-  <!-- ===================== WHAT'S INCLUDED ===================== -->
+  <!-- BUILD YOUR ROUTE + WHAT'S INCLUDED — 2-col split -->
   <section class="section section--alt">
-    <div class="container" style="max-width:900px;">
-      <h2>What's Included</h2>
-      <p>Most of our routes can include:</p>
-      <ul style="padding-left:20px;">
-        <li>A local guide</li>
-        <li>Site entry arrangements</li>
-        <li>Transport coordination (on request)</li>
-        <li>Community visits</li>
-        <li>Meals (on request)</li>
-      </ul>
-      <p><em>Charges vary by route, group size and duration. See our <a href="charges.html">Charges & Pricing page</a> for details.</em></p>
+    <div class="container">
+      <div class="split split--top">
+        <div>
+          <h2>We'll Build Your Route With You</h2>
+          <p>Every visitor is different. Some want a quick half-day tea experience. Others want to spend three days exploring caves, culture and community projects.</p>
+          <p>Tell us what you're interested in, how much time you have, and how many people are travelling — and we'll design a route that works.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:20px;">Request a Custom Route</a>
+        </div>
+        <div class="card"><div class="card-body">
+          <h2>What's Included</h2>
+          <p>Most of our routes can include:</p>
+          <ul style="padding-left:20px;">
+            <li>A local guide</li>
+            <li>Site entry arrangements</li>
+            <li>Transport coordination (on request)</li>
+            <li>Community visits</li>
+            <li>Meals (on request)</li>
+          </ul>
+          <p style="margin-top:12px;"><em>Charges vary by route, group size and duration. See our <a href="charges.html">Charges &amp; Pricing page</a> for details.</em></p>
+        </div></div>
+      </div>
     </div>
   </section>
 
-  <!-- ===================== CTA ===================== -->
   <section class="cta-banner">
     <div class="container">
       <h2>Choose Your Route</h2>
@@ -206,7 +259,6 @@
     </div>
   </section>
 
-  <!-- ===================== FOOTER ===================== -->
   <footer class="site-footer">
     <div class="footer-grid">
       <div>
@@ -220,15 +272,16 @@
           <li><a href="discover.html">Discover Kericho</a></li>
           <li><a href="routes.html">Routes</a></li>
           <li><a href="charges.html">Charges</a></li>
+          <li><a href="accommodation.html">Accommodation</a></li>
         </ul>
       </div>
       <div>
         <h4>Connect</h4>
         <ul>
-          <li><a href="news.html">News & Events</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
           <li><a href="community.html">Community</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy & Consent</a></li>
+          <li><a href="privacy.html">Privacy &amp; Consent</a></li>
         </ul>
       </div>
       <div>
@@ -241,7 +294,23 @@
         </p>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <div class="footer-bar-group">
+          <span>📍 Kericho County, Kenya</span>
+          <a href="tel:+254722801509">📞 +254 722 801 509</a>
+          <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◉</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="X">𝕏</a>
+        </div>
+        <span class="footer-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      </div>
+    </div>
+    <div style="text-align:center; font-size:0.85rem; color:#7A807C; padding:16px 24px 24px;">
       © 2026 Inclusive Development Solutions Self-Help Group. All rights reserved.
     </div>
   </footer>

@@ -3,14 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>News & Events | Kericho Community Ecotourism</title>
+  <title>News &amp; Events | Kericho Community Ecotourism</title>
   <meta name="description" content="Read the latest news from Kericho Community Ecotourism — including our logo competition, award ceremony, and upcoming events.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      <div class="topbar-links">
+        <span>📍 Kericho County, Kenya</span>
+        <a href="tel:+254722801509">📞 +254 722 801 509</a>
+        <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+      </div>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="nav-wrap">
@@ -22,90 +33,157 @@
       </button>
       <ul class="nav-menu">
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="discover.html">Discover Kericho</a></li>
-        <li><a href="routes.html">Routes</a></li>
-        <li><a href="charges.html">Charges</a></li>
-        <li><a href="news.html" class="active">News</a></li>
-        <li><a href="community.html">Community</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-dropdown">
+          <a href="discover.html">Discover Kericho</a>
+          <ul class="dropdown">
+            <li><a href="discover.html#tea-country">Tea Country</a></li>
+            <li><a href="discover.html#cultural-heritage">Cultural Heritage</a></li>
+            <li><a href="discover.html#natural-wonders">Natural Wonders</a></li>
+            <li><a href="discover.html#community-encounters">Community Encounters</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="routes.html">Tourist Routes</a>
+          <ul class="dropdown">
+            <li><a href="routes.html#ainamoi">Ainamoi Route</a></li>
+            <li><a href="routes.html#kipsitet">Kipsitet Route</a></li>
+            <li><a href="routes.html#bureti">Bureti Route</a></li>
+            <li><a href="routes.html#kipkelion">Kipkelion Route</a></li>
+            <li><a href="routes.html#southern">Southern Route</a></li>
+          </ul>
+        </li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="plan-trip.html" class="nav-cta">Plan Your Trip</a></li>
       </ul>
     </div>
   </header>
 
   <section class="section section--alt" style="padding:48px 0; text-align:center;">
     <div class="container">
-      <h1>News & Events</h1>
+      <h1>News &amp; Events</h1>
       <p class="lead">Milestones, updates and what's coming next.</p>
     </div>
   </section>
 
+  <!-- LEAD STORY — 2-col: logo image left, headline + intro right -->
   <section class="section">
-    <div class="container" style="max-width:900px;">
+    <div class="container">
+      <div class="split split--top">
+        <div>
+          <img src="images/logo.png" alt="The winning Kericho Community Ecotourism logo" style="border-radius:8px; width:100%; height:auto;">
+        </div>
+        <div>
+          <p style="color:var(--trail-gold); font-weight:600; font-size:0.9rem; letter-spacing:1px; text-transform:uppercase;">13 September 2026 · Kipchimchim, Kericho County</p>
+          <h2>Kericho Community Ecotourism Unveils New Identity at Award Ceremony</h2>
+          <p>On Sunday 13 September 2026, Inclusive Development Solutions Self-Help Group hosted the <strong>IDS Ecotourism Logo Award Ceremony</strong> at Kipchimchim — marking the end of a county-wide design competition that drew <strong>28 entries</strong> from residents across Kericho.</p>
+          <p>The winning design — a single tea leaf with a gold trail running through its centre — was selected for its simplicity, its cultural meaning, and its suitability for reproduction on signage, certificates and uniforms. The logo was designed to express <strong>place and journey</strong> through one symbol: the footpaths that communities in Kericho have walked for generations.</p>
+          <p><strong>The winning entry</strong> received a Certificate of Merit and public recognition at the ceremony.</p>
+        </div>
+      </div>
 
-      <!-- WINNING LOGO PHOTO -->
-      <img src="images/logo.png" alt="The winning Kericho Community Ecotourism logo" style="border-radius:8px; width:100%; height:auto; margin-bottom:40px;">
+      <!-- MEET THE FINALISTS -->
+      <div style="margin-top:48px;">
+        <h3>Meet the Finalists</h3>
+        <p>From 28 entries across the county, three designs were judged best by our panel:</p>
+        <div class="grid grid-3" style="margin:24px 0;">
+          <div class="card"><div class="card-body">
+            <img src="images/first.jpeg" alt="Winning logo design by Nicholas Kokitash" loading="lazy" style="border-radius:8px; width:100%; height:auto; margin-bottom:12px;">
+            <h4 style="margin-bottom:4px;">Nicholas Kokitash</h4>
+            <p style="margin:0;"><strong>Winner</strong></p>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <img src="images/second.jpeg" alt="Logo design by Purity Chepkemoi" loading="lazy" style="border-radius:8px; width:100%; height:auto; margin-bottom:12px;">
+            <h4 style="margin-bottom:4px;">Purity Chepkemoi</h4>
+            <p style="margin:0;"><strong>Finalist</strong></p>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <img src="images/third.jpeg" alt="Logo design by Leo Gathua" loading="lazy" style="border-radius:8px; width:100%; height:auto; margin-bottom:12px;">
+            <h4 style="margin-bottom:4px;">Leo Gathua</h4>
+            <p style="margin:0;"><strong>Finalist</strong></p>
+          </div></div>
+        </div>
+        <p><em>A panel of IDS members reviewed all 28 entries against three criteria: relevance, originality and suitability for reproduction.</em></p>
+      </div>
+    </div>
+  </section>
 
-      <p style="color:var(--trail-gold); font-weight:600; font-size:0.9rem; letter-spacing:1px; text-transform:uppercase;">13 September 2026 · Kipchimchim, Kericho County</p>
-      <h2>Kericho Community Ecotourism Unveils New Identity at Award Ceremony</h2>
+  <!-- GUESTS & EVENT — 2-col: guests list + event photo -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="split split--top">
+        <div>
+          <h3>Guests and partners in attendance</h3>
+          <ul style="padding-left:20px;">
+            <li><strong>Hon. Eric Bett</strong> — Guest of Honour</li>
+            <li><strong>Hon. Benjamin Langat, MP for Ainamoi</strong> — Invited; sent a contribution toward youth activities</li>
+            <li>Representatives from <strong>Ernestea Tea Company</strong> and <strong>Browns Plantation</strong></li>
+            <li>Representatives from <strong>Emmanuel AGC Church</strong></li>
+            <li>Officials from the <strong>County Government of Kericho</strong></li>
+            <li>Village heads from Brooke</li>
+            <li>All 28 competition entrants and their guests</li>
+          </ul>
+        </div>
+        <div>
+          <img src="images/cake.jpg" alt="Scenes from the IDS Ecotourism Logo Award Ceremony" style="border-radius:8px; width:100%; height:auto;">
+        </div>
+      </div>
 
-      <p>On Sunday 13 September 2026, Inclusive Development Solutions Self-Help Group hosted the <strong>IDS Ecotourism Logo Award Ceremony</strong> at Kipchimchim — marking the end of a county-wide design competition that drew <strong>28 entries</strong> from residents across Kericho.</p>
+      <div class="highlight" style="margin-top:40px;">
+        The ceremony included lunch, prize presentations, the cutting of a cake bearing the winning design, and speeches from IDS members. <strong>Sheila Chepkemoi</strong> introduced IDS and the ecotourism programme; <strong>Roy Kipngeno</strong> served as Master of Ceremonies; and <strong>Joan Cherotich</strong> gave the vote of thanks.
+      </div>
 
-      <p>The winning design — a single tea leaf with a gold trail running through its centre — was selected for its simplicity, its cultural meaning, and its suitability for reproduction on signage, certificates and uniforms. The logo was designed to express <strong>place and journey</strong> through one symbol: the footpaths that communities in Kericho have walked for generations.</p>
+      <p style="margin-top:24px;"><strong>What's next:</strong> The new identity will be rolled out across the programme's website, signposts, certificates and merchandise — including branded t-shirts, cups and notebooks. The IDS organisation retains its own separate logo and identity.</p>
+    </div>
+  </section>
 
-      <p><strong>The winning entry</strong> <em></em> received a Certificate of Merit and public recognition at the ceremony.</p>
+  <!-- MORE FROM 2026 — 2-card grid -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>More from 2026</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="card"><div class="card-body">
+          <h3>14 August 2026 — Logo Competition Closed</h3>
+          <p>Entries for the Kericho Community Ecotourism design competition closed on 14 August 2026. We received 28 submissions — logos, taglines and colour palettes — from residents across the county. Thank you to everyone who took part.</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>Late August 2026 — Shortlisting and Judging</h3>
+          <p>Every entry was reviewed by our team, with shortlisting and judging running through late August. Winners were selected based on relevance, originality and suitability for the programme.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
 
-      <h3>Guests and partners in attendance</h3>
-      <ul style="padding-left:20px;">
-        <li><strong>Hon. Eric Bett</strong> — Guest of Honour</li>
-        <li><strong>Hon. Benjamin Langat, MP for Ainamoi</strong> — Invited; sent a contribution toward youth activities</li>
-        <li>Representatives from <strong>Ernestea Tea Company</strong> and <strong>Browns Plantation</strong></li>
-        <li>Representatives from <strong>Emmanuel AGC Church</strong></li>
-        <li>Officials from the <strong>County Government of Kericho</strong></li>
-        <li>Village heads from Brooke</li>
-        <li>All 28 competition entrants and their guests</li>
-      </ul>
-
-      <p>The ceremony included lunch, prize presentations, the cutting of a cake bearing the winning design, and speeches from IDS members. <strong>Sheila Chepkemoi</strong> introduced IDS and the ecotourism programme; <strong>Roy Kipngeno</strong> served as Master of Ceremonies; and <strong>Joan Cherotich</strong> gave the vote of thanks.</p>
-
-      <p><strong>What's next:</strong> The new identity will be rolled out across the programme's website, signposts, certificates and merchandise — including branded t-shirts, cups and notebooks. The IDS organisation retains its own separate logo and identity.</p>
-
-      <!-- CAKE / EVENT PHOTO -->
-      <img src="images/cake.jpg" alt="Scenes from the IDS Ecotourism Logo Award Ceremony" style="border-radius:8px; width:100%; height:auto; margin:40px 0;">
-
-      <hr style="margin:56px 0; border:none; border-top:1px solid var(--light-grey);">
-
-      <h2>More from 2026</h2>
-
-      <h3>14 August 2026 — Logo Competition Closed</h3>
-      <p>Entries for the Kericho Community Ecotourism design competition closed on 14 August 2026. We received 28 submissions — logos, taglines and colour palettes — from residents across the county. Thank you to everyone who took part.</p>
-
-      <h3>Late August 2026 — Shortlisting and Judging</h3>
-      <p>Every entry was reviewed by our team, with shortlisting and judging running through late August. Winners were selected based on relevance, originality and suitability for the programme.</p>
-
-      <hr style="margin:56px 0; border:none; border-top:1px solid var(--light-grey);">
-
-      <h2>What's Coming</h2>
-      <p>We are currently planning the next phase of the programme, including:</p>
-      <ul style="padding-left:20px;">
-        <li>Rollout of the new logo across the website, signposts and merchandise</li>
-        <li>Formalising partnerships with tea estates and other site owners</li>
-        <li>Finalising the geographic routes for visitors</li>
-        <li>Launching our first bookable community experiences</li>
-      </ul>
-      <p>To be notified of upcoming events and news, follow us on social media or <a href="contact.html">contact us</a>.</p>
-
-      <hr style="margin:56px 0; border:none; border-top:1px solid var(--light-grey);">
-
-      <h2>Media & Press</h2>
-      <p>For media enquiries, interviews or high-resolution images, please contact:</p>
-      <p>
-        <strong>Joan Cherotich</strong> — Communications Manager<br>
-        📞 +254 722 801 509<br>
-        ✉️ hello@inclusivedevelopmentsolutions.com
-      </p>
-      <p><em>Please note: all images of identifiable individuals are published only with documented consent, in line with Kenya's Data Protection Act, 2019.</em></p>
-
+  <!-- WHAT'S COMING + MEDIA & PRESS — 2-col split -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="split split--top">
+        <div>
+          <h2>What's Coming</h2>
+          <p>We are currently planning the next phase of the programme, including:</p>
+          <ul style="padding-left:20px;">
+            <li>Rollout of the new logo across the website, signposts and merchandise</li>
+            <li>Formalising partnerships with tea estates and other site owners</li>
+            <li>Finalising the geographic routes for visitors</li>
+            <li>Launching our first bookable community experiences</li>
+          </ul>
+          <p>To be notified of upcoming events and news, follow us on social media or <a href="contact.html">contact us</a>.</p>
+        </div>
+        <div class="card"><div class="card-body">
+          <h2>Media &amp; Press</h2>
+          <p>For media enquiries, interviews or high-resolution images, please contact:</p>
+          <p>
+            <strong>Joan Cherotich</strong> — Communications Manager<br>
+            📞 +254 722 801 509<br>
+            ✉️ hello@inclusivedevelopmentsolutions.com
+          </p>
+          <p><em>Please note: all images of identifiable individuals are published only with documented consent, in line with Kenya's Data Protection Act, 2019.</em></p>
+        </div></div>
+      </div>
     </div>
   </section>
 
@@ -130,15 +208,16 @@
           <li><a href="discover.html">Discover Kericho</a></li>
           <li><a href="routes.html">Routes</a></li>
           <li><a href="charges.html">Charges</a></li>
+          <li><a href="accommodation.html">Accommodation</a></li>
         </ul>
       </div>
       <div>
         <h4>Connect</h4>
         <ul>
-          <li><a href="news.html">News & Events</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
           <li><a href="community.html">Community</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy & Consent</a></li>
+          <li><a href="privacy.html">Privacy &amp; Consent</a></li>
         </ul>
       </div>
       <div>
@@ -151,7 +230,23 @@
         </p>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <div class="footer-bar-group">
+          <span>📍 Kericho County, Kenya</span>
+          <a href="tel:+254722801509">📞 +254 722 801 509</a>
+          <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◉</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="X">𝕏</a>
+        </div>
+        <span class="footer-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      </div>
+    </div>
+    <div style="text-align:center; font-size:0.85rem; color:#7A807C; padding:16px 24px 24px;">
       © 2026 Inclusive Development Solutions Self-Help Group. All rights reserved.
     </div>
   </footer>

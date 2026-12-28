@@ -6,15 +6,24 @@
   <title>Kericho Community Ecotourism | Follow the Leaf. Discover Kericho's Story.</title>
   <meta name="description" content="Discover Kericho's tea estates, cultural heritage sites, waterfalls and community experiences. Community-led ecotourism in Kericho County, Kenya.">
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      <div class="topbar-links">
+        <span>📍 Kericho County, Kenya</span>
+        <a href="tel:+254722801509">📞 +254 722 801 509</a>
+        <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+      </div>
+    </div>
+  </div>
 
   <!-- ===================== HEADER ===================== -->
   <header class="site-header">
@@ -27,87 +36,152 @@
       </button>
       <ul class="nav-menu">
         <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="discover.html">Discover Kericho</a></li>
-        <li><a href="routes.html">Routes</a></li>
-        <li><a href="charges.html">Charges</a></li>
-        <li><a href="news.html">News</a></li>
-        <li><a href="community.html">Community</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-dropdown">
+          <a href="discover.html">Discover Kericho</a>
+          <ul class="dropdown">
+            <li><a href="discover.html#tea-country">Tea Country</a></li>
+            <li><a href="discover.html#cultural-heritage">Cultural Heritage</a></li>
+            <li><a href="discover.html#natural-wonders">Natural Wonders</a></li>
+            <li><a href="discover.html#community-encounters">Community Encounters</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="routes.html">Tourist Routes</a>
+          <ul class="dropdown">
+            <li><a href="routes.html#ainamoi">Ainamoi Route</a></li>
+            <li><a href="routes.html#kipsitet">Kipsitet Route</a></li>
+            <li><a href="routes.html#bureti">Bureti Route</a></li>
+            <li><a href="routes.html#kipkelion">Kipkelion Route</a></li>
+            <li><a href="routes.html#southern">Southern Route</a></li>
+          </ul>
+        </li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+        <li><a href="blog.html">Blog</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="plan-trip.html" class="nav-cta">Plan Your Trip</a></li>
       </ul>
     </div>
   </header>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="hero" style="--hero-image: url('images/visitors-walking.jpg');">
-    <div class="hero-inner">
-      <h1>Follow the Leaf.<br>Discover <span class="accent">Kericho's Story.</span></h1>
-      <p>Kericho is more than tea. It is a county of forest paths, cave stories, cool highland air and communities that have welcomed travellers for generations.</p>
-      <div class="hero-buttons">
-        <a href="routes.html" class="btn btn-primary">Explore Routes</a>
-        <a href="contact.html" class="btn btn-outline">Plan Your Visit</a>
+  <!-- ===================== CINEMATIC HERO ===================== -->
+  <section class="cinema" aria-label="Kericho at first light">
+    <div class="cinema-bg" style="background-image: url('images/visitors-walking.jpg');"></div>
+    <div class="cinema-glow" aria-hidden="true"></div>
+
+    <div class="cinema-inner">
+      <h1 class="cinema-title">
+        Kericho,<br>
+        <em>at first light.</em>
+      </h1>
+      <p class="cinema-sub">
+        Follow the path the highlands have always walked.
+      </p>
+      <div class="cinema-cta">
+        <a href="routes.html" class="btn btn-gold">Explore the Routes →</a>
+        <a href="about.html" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+
+    <a href="#what-you-can-experience" class="cinema-scroll" aria-label="Scroll to content">
+      <span class="cinema-scroll-line"></span>
+      <span class="cinema-scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===================== FEATURE STRIP ===================== -->
+  <section class="feature-strip">
+    <div class="feature-strip-inner">
+      <div class="feature">
+        <div class="feature-icon">🌿</div>
+        <div class="feature-text">Community-first<br>Ecotourism</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⛰️</div>
+        <div class="feature-text">Stunning Landscapes<br>&amp; Views</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📷</div>
+        <div class="feature-text">Rich Cultural<br>Heritage</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🛡️</div>
+        <div class="feature-text">Safe &amp; Welcoming<br>Destination</div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== WELCOME ===================== -->
-  <section class="section">
+  <!-- ===================== TOP ATTRACTIONS ===================== -->
+  <section class="section" id="what-you-can-experience">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center; gap:60px;">
-        <div>
-          <img src="images/local-guide.jpg" alt="A local guide welcoming visitors in Kericho" style="border-radius:8px; width:100%; height:auto;">
-        </div>
-        <div>
-          <h2>Karibu Kericho</h2>
-          <p>Kericho Community Ecotourism is a community-led initiative that opens the doors of our county to visitors in a way that respects the land and benefits the people who live on it.</p>
-          <p>Every route you take is designed with local communities — from tea estate workers and cultural custodians to self-help groups and small businesses. When you visit, your journey supports families, preserves heritage and keeps our landscapes cared for.</p>
-          <p><strong>This is not mass tourism. This is a county sharing itself, one trail at a time.</strong></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== EXPERIENCES ===================== -->
-  <section class="section section--alt">
-    <div class="container">
-      <div class="section-head">
+      <div class="rule-head">
         <h2>What You Can Experience</h2>
-        <p>Four kinds of experience, all rooted in Kericho's land and people.</p>
       </div>
 
-      <div class="grid grid-4">
-        <div class="card">
-          <div class="card-body">
-            <span class="icon"></span>
-            <h3>Tea Country</h3>
-            <p>Walk through working tea estates, watch leaves being plucked, tour a factory and taste freshly processed Kericho tea.</p>
+      <div class="attractions-grid">
+        <a href="discover.html#tea-country" class="attraction-card">
+          <img src="images/estate.jpeg" alt="Tea plantations in Kericho">
+          <div class="attraction-label">
+            <strong>Tea Country</strong>
+            <span>Walk through working tea estates</span>
           </div>
-        </div>
-        <div class="card">
-          <div class="card-body">
-            <span class="icon"></span>
-            <h3>Cultural Heritage</h3>
-            <p>Visit the Kipsigis Museum, hear stories behind sacred sites, and learn about communities who have called these highlands home for centuries.</p>
+        </a>
+        <a href="discover.html#cultural-heritage" class="attraction-card">
+          <img src="images/kipsigis.jpeg" alt="Kipsigis cultural heritage">
+          <div class="attraction-label">
+            <strong>Cultural Heritage</strong>
+            <span>Stories of the Kipsigis highlands</span>
           </div>
-        </div>
-        <div class="card">
-          <div class="card-body">
-            <span class="icon"></span>
-            <h3>Natural Wonders</h3>
-            <p>Discover caves, waterfalls and forest trails in Ainamoi, Kipkelion, Bureti and beyond — many known only to locals.</p>
+        </a>
+        <a href="discover.html#natural-wonders" class="attraction-card">
+          <img src="images/waterfall.jpeg" alt="Reresik Cave and natural wonders">
+          <div class="attraction-label">
+            <strong>Natural Wonders</strong>
+            <span>Caves, waterfalls &amp; forest trails</span>
           </div>
-        </div>
-        <div class="card">
-          <div class="card-body">
-            <span class="icon"></span>
-            <h3>Community Encounters</h3>
-            <p>Meet self-help groups and community organisations, see their work first-hand, and understand how tourism can change lives.</p>
+        </a>
+        <a href="discover.html#community-encounters" class="attraction-card">
+          <img src="images/self.jpg" alt="Community encounters in Kericho">
+          <div class="attraction-label">
+            <strong>Community Encounters</strong>
+            <span>Meet self-help groups &amp; partners</span>
           </div>
-        </div>
+        </a>
+        <a href="routes.html" class="attraction-card">
+          <img src="images/route-map.jpg" alt="Kericho ecotourism routes">
+          <div class="attraction-label">
+            <strong>Explore by Route</strong>
+            <span>Five geographic routes</span>
+          </div>
+        </a>
       </div>
 
       <div style="text-align:center; margin-top:48px;">
         <a href="discover.html" class="btn btn-green">See All Experiences</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT + PLAN SPLIT ===================== -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-split-photo">
+          <img src="images/local-guide.jpg" alt="A local guide welcoming visitors in Kericho">
+        </div>
+        <div class="about-split-copy">
+          <h2>Karibu Kericho</h2>
+          <p>Kericho Community Ecotourism is a community-led initiative that opens the doors of our county to visitors in a way that respects the land and benefits the people who live on it.</p>
+          <p>Every route you take is designed with local communities — from tea estate workers and cultural custodians to self-help groups and small businesses. When you visit, your journey supports families, preserves heritage and keeps our landscapes cared for.</p>
+          <p><strong>This is not mass tourism. This is a county sharing itself, one trail at a time.</strong></p>
+          <a href="about.html" class="btn btn-green">Learn More →</a>
+        </div>
+        <div class="plan-card">
+          <h2>Plan Your Visit Today!</h2>
+          <p>Whether you are planning a day trip, a group tour or a longer stay, we will help you build a route that fits your time and interests.</p>
+          <a href="plan-trip.html" class="btn btn-green">Get Started →</a>
+          <span class="leaf-deco">🍃</span>
+        </div>
       </div>
     </div>
   </section>
@@ -172,9 +246,7 @@
         </div></div>
       </div>
 
-      <img src="images/visitors-walking.jpg" alt="Visitors walking with a local guide through tea country" style="border-radius:8px; width:100%; height:auto;">
-    </div>
-  </section>
+      
 
   <!-- ===================== NEWS ===================== -->
   <section class="section">
@@ -183,12 +255,12 @@
         <h2>Latest from Kericho Community Ecotourism</h2>
       </div>
 
-      <div class="card" style="max-width:800px; margin:0 auto;">
+      <div class="card">
         <div class="card-body">
-          <p style="color:var(--trail-gold); font-weight:600; font-size:0.9rem; letter-spacing:1px; text-transform:uppercase;">13 September 2026</p>
+          <p style="color:var(--trail-gold); font-weight:600; letter-spacing:1px; text-transform:uppercase; margin-bottom:8px;">13 September 2026</p>
           <h3>Our New Identity Unveiled</h3>
           <p>After a county-wide design competition with 28 entrants, we proudly unveiled the new Kericho Community Ecotourism logo at our award ceremony in Kipchimchim.</p>
-          <a href="news.html" class="btn btn-primary" style="margin-top:12px;">Read More</a>
+          <a href="blog.html" class="btn btn-primary" style="margin-top:12px;">Read More</a>
         </div>
       </div>
     </div>
@@ -200,7 +272,7 @@
       <h2>Ready to Follow the Leaf?</h2>
       <p>Whether you are planning a day trip, a group tour or a longer stay, we will help you build a route that fits your time and interests.</p>
       <a href="contact.html" class="btn btn-primary">Contact Us to Plan Your Visit</a>
-      <p style="margin-top:32px; font-size:0.95rem;">
+      <p style="margin-top:32px;">
         📞 +254 722 801 509 &nbsp;·&nbsp; ✉️ hello@inclusivedevelopmentsolutions.com
       </p>
     </div>
@@ -220,20 +292,21 @@
           <li><a href="discover.html">Discover Kericho</a></li>
           <li><a href="routes.html">Routes</a></li>
           <li><a href="charges.html">Charges</a></li>
+          <li><a href="accommodation.html">Accommodation</a></li>
         </ul>
       </div>
       <div>
         <h4>Connect</h4>
         <ul>
-          <li><a href="news.html">News & Events</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
           <li><a href="community.html">Community</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy & Consent</a></li>
+          <li><a href="privacy.html">Privacy &amp; Consent</a></li>
         </ul>
       </div>
       <div>
         <h4>Get in Touch</h4>
-        <p style="font-size:0.95rem;">
+        <p>
           Joan Cherotich<br>
           Communications Manager<br>
           📞 +254 722 801 509<br>
@@ -241,7 +314,25 @@
         </p>
       </div>
     </div>
-    <div class="footer-bottom">
+
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <div class="footer-bar-group">
+          <span>📍 Kericho County, Kenya</span>
+          <a href="tel:+254722801509">📞 +254 722 801 509</a>
+          <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◉</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="X">𝕏</a>
+        </div>
+        <span class="footer-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      </div>
+    </div>
+
+    <div style="text-align:center; font-size:0.85rem; color:#7A807C; padding:16px 24px 24px;">
       © 2026 Inclusive Development Solutions Self-Help Group. All rights reserved.
     </div>
   </footer>

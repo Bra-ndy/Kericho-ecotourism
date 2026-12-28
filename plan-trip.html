@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Trip | Kericho Community Ecotourism</title>
+  <meta name="description" content="Plan your visit to Kericho County — choose a route, check charges, find accommodation and contact our team.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* --- PAGE-SPECIFIC ENHANCEMENTS --- */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .fact-card {
+      background: var(--white);
+      border: 1px solid var(--light-grey);
+      border-radius: 12px;
+      padding: 26px 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .fact-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--tea-green);
+      box-shadow: var(--shadow-lg);
+    }
+    .fact-card h3 {
+      font-size: 1.15rem;
+      margin: 0 0 10px;
+      color: var(--tea-green-dark);
+    }
+    .fact-card p {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--grey);
+      line-height: 1.6;
+    }
+
+    /* Good to Know — clean rows, no bullets */
+    .g2k-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .g2k-card {
+      background: var(--white);
+      border: 1px solid var(--light-grey);
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .g2k-row {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--light-grey);
+    }
+    .g2k-row:first-child { padding-top: 0; }
+    .g2k-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .g2k-row strong {
+      display: block;
+      color: var(--tea-green-dark);
+      font-size: 1.02rem;
+      margin-bottom: 4px;
+    }
+    .g2k-row p {
+      margin: 0;
+      color: var(--grey);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .facts-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .facts-grid { grid-template-columns: 1fr; }
+      .g2k-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      <div class="topbar-links">
+        <span>📍 Kericho County, Kenya</span>
+        <a href="tel:+254722801509">📞 +254 722 801 509</a>
+        <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="Kericho Community Ecotourism logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-menu').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-dropdown">
+          <a href="discover.html">Discover Kericho</a>
+          <ul class="dropdown">
+            <li><a href="discover.html#tea-country">Tea Country</a></li>
+            <li><a href="discover.html#cultural-heritage">Cultural Heritage</a></li>
+            <li><a href="discover.html#natural-wonders">Natural Wonders</a></li>
+            <li><a href="discover.html#community-encounters">Community Encounters</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="routes.html">Tourist Routes</a>
+          <ul class="dropdown">
+            <li><a href="routes.html#ainamoi">Ainamoi Route</a></li>
+            <li><a href="routes.html#kipsitet">Kipsitet Route</a></li>
+            <li><a href="routes.html#bureti">Bureti Route</a></li>
+            <li><a href="routes.html#kipkelion">Kipkelion Route</a></li>
+            <li><a href="routes.html#southern">Southern Route</a></li>
+          </ul>
+        </li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="plan-trip.html" class="nav-cta active">Plan Your Trip</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Quick Facts — now the first section with the page h1 -->
+  <section class="section" style="padding-top:72px;">
+    <div class="container">
+      <div class="section-head">
+        <h1>Plan Your Trip</h1>
+        <p>Everything you need to build a route that fits your time and interests.</p>
+      </div>
+
+      <h2 style="text-align:center; margin-bottom:24px;">Quick Facts</h2>
+
+      <div class="facts-grid">
+        <div class="fact-card">
+          <h3>Best Time to Visit</h3>
+          <p>Kericho's cool highland climate makes it a year-round destination; the greenest tea fields are after the long rains.</p>
+        </div>
+        <div class="fact-card">
+          <h3>Altitude</h3>
+          <p>Kericho sits at roughly 2,000 m above sea level — mild days, cool evenings; pack a light layer.</p>
+        </div>
+        <div class="fact-card">
+          <h3>Currency</h3>
+          <p>Kenyan Shilling (KES). Mobile money (M-Pesa) is widely accepted; carry some cash for rural stops.</p>
+        </div>
+        <div class="fact-card">
+          <h3>Languages</h3>
+          <p>Kiswahili and English are official; Kipsigis is widely spoken locally. Guides can translate on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Four Simple Steps</h2>
+        <p>Whether you are planning a day trip, a group tour or a longer stay, here is how to get started.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="card"><div class="card-body">
+          <span class="icon">1</span>
+          <h3>Choose a Route</h3>
+          <p>Browse our five geographic routes — Ainamoi, Kipsitet, Bureti, Kipkelion and Southern — and pick the highlights that interest you.</p>
+          <a href="routes.html" class="btn btn-green" style="margin-top:8px;">View Routes</a>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="icon">2</span>
+          <h3>Check Charges</h3>
+          <p>See entry fees, guide rates and community contributions so you can budget with confidence.</p>
+          <a href="charges.html" class="btn btn-green" style="margin-top:8px;">View Charges</a>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="icon">3</span>
+          <h3>Find a Stay</h3>
+          <p>Look through accommodation options near your chosen route, from town hotels to community guesthouses.</p>
+          <a href="accommodation.html" class="btn btn-green" style="margin-top:8px;">Accommodation</a>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="icon">4</span>
+          <h3>Get in Touch</h3>
+          <p>Contact our team to confirm arrangements, ask questions and finalise your itinerary.</p>
+          <a href="contact.html" class="btn btn-green" style="margin-top:8px;">Contact Us</a>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Good to Know</h2>
+      </div>
+
+      <div class="g2k-grid">
+        <div class="g2k-card">
+          <div class="g2k-row">
+            <strong>Best time to visit</strong>
+            <p>Kericho's cool highland climate makes it a year-round destination; the greenest tea fields are after the long rains.</p>
+          </div>
+          <div class="g2k-row">
+            <strong>Getting there</strong>
+            <p>Kericho is easily reached from major towns in western Kenya; ask us for directions and transport advice.</p>
+          </div>
+        </div>
+        <div class="g2k-card">
+          <div class="g2k-row">
+            <strong>Guiding</strong>
+            <p>Our routes are led by local guides who grew up in the area — tell us your interests and we will match you with the right guide.</p>
+          </div>
+          <div class="g2k-row">
+            <strong>Responsible travel</strong>
+            <p>Please respect communities, ask before taking photographs of people, and follow your guide's advice on sacred sites.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Build Your Route?</h2>
+      <p>Send us your dates, group size and interests and we will help you plan a visit that fits.</p>
+      <a href="contact.html" class="btn btn-primary">Contact Us to Plan Your Visit</a>
+      <p style="margin-top:32px; font-size:0.95rem;">
+        📞 +254 722 801 509 &nbsp;·&nbsp; ✉️ hello@inclusivedevelopmentsolutions.com
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Kericho Community Ecotourism</h4>
+        <p class="footer-about">An initiative of Inclusive Development Solutions (IDS) Self-Help Group, Kericho County, Kenya.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="discover.html">Discover Kericho</a></li>
+          <li><a href="routes.html">Routes</a></li>
+          <li><a href="charges.html">Charges</a></li>
+          <li><a href="accommodation.html">Accommodation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="blog.html">Blog &amp; News</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy &amp; Consent</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <p style="font-size:0.95rem;">
+          Joan Cherotich<br>
+          Communications Manager<br>
+          📞 +254 722 801 509<br>
+          ✉️ hello@inclusivedevelopmentsolutions.com
+        </p>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <div class="footer-bar-group">
+          <span>📍 Kericho County, Kenya</span>
+          <a href="tel:+254722801509">📞 +254 722 801 509</a>
+          <a href="mailto:hello@inclusivedevelopmentsolutions.com">✉️ hello@inclusivedevelopmentsolutions.com</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◉</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="X">𝕏</a>
+        </div>
+        <span class="footer-tagline">Follow beyond the leaf. Discover Kericho's story.</span>
+      </div>
+    </div>
+    <div style="text-align:center; font-size:0.85rem; color:#7A807C; padding:16px 24px 24px;">
+      © 2026 Inclusive Development Solutions Self-Help Group. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
