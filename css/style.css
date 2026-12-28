@@ -1749,3 +1749,201 @@ html, body {
 .container, .section, .section * {
   min-width: 0;
 }
+
+/* ============================================================
+   MOBILE POLISH PASS — ≤ 720px
+   ============================================================ */
+
+@media (max-width: 720px) {
+
+  /* ---------- TOPBAR: single-line compact ---------- */
+  .topbar {
+    font-size: 0.8rem;
+  }
+  .topbar-inner {
+    padding: 8px 16px;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .topbar-tagline { display: none; }
+  .topbar-links {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 14px;
+    line-height: 1.4;
+  }
+  .topbar-links span,
+  .topbar-links a {
+    white-space: nowrap;
+  }
+  /* Hide the long email on very small screens — phone is more useful */
+  .topbar-links a[href^="mailto"] {
+    display: none;
+  }
+
+  /* ---------- HEADER: tighter bar ---------- */
+  .nav-wrap {
+    padding: 10px 16px;
+  }
+  .nav-logo img {
+    height: 40px;
+  }
+  .nav-toggle {
+    padding: 8px;
+  }
+  .nav-toggle span {
+    width: 22px;
+  }
+
+  /* ---------- CINEMATIC HERO: comfortable on phone ---------- */
+  .cinema {
+    min-height: 78vh;
+    padding-top: 0;
+  }
+  .cinema-inner {
+    padding: 24px 20px 96px;
+  }
+  .cinema-title {
+    font-size: clamp(2.2rem, 11vw, 3rem);
+    line-height: 1.05;
+    margin-bottom: 14px;
+  }
+  .cinema-sub {
+    font-size: 1rem;
+    line-height: 1.55;
+    margin-bottom: 28px;
+    max-width: 100%;
+  }
+  .cinema-cta {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+  .cinema-cta .btn {
+    width: 100%;
+    padding: 15px 24px;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 999px;
+  }
+  .btn-gold { width: 100%; }
+  .btn-ghost { width: 100%; }
+
+  /* Make hero gradient a bit darker at the bottom for text contrast */
+  .cinema::after {
+    background: linear-gradient(
+      180deg,
+      rgba(18, 67, 22, 0.55) 0%,
+      rgba(18, 67, 22, 0.72) 55%,
+      rgba(18, 67, 22, 0.92) 100%
+    );
+  }
+  .cinema-glow {
+    top: -30%;
+    right: -30%;
+    width: 90vw;
+    height: 90vw;
+  }
+
+  /* ---------- FEATURE STRIP: clean vertical list ---------- */
+  .feature-strip-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px 20px;
+  }
+  .feature {
+    width: 100%;
+    flex: 0 0 auto;
+    gap: 14px;
+  }
+  .feature-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+  }
+  .feature-text {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  /* ---------- WHATSAPP FLOAT ---------- */
+  .wa-float {
+    bottom: 18px;
+    right: 18px;
+    padding: 12px;
+    border-radius: 50%;
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.5);
+  }
+  .wa-float-label { display: none; }
+  .wa-float svg { width: 24px; height: 24px; }
+
+  /* ---------- GLOBAL SPACING ---------- */
+  .section { padding: 48px 0; }
+  .section-head { margin-bottom: 28px; }
+  .section-head p { font-size: 1rem; }
+  .lead { font-size: 1.05rem; }
+  h1 { font-size: clamp(1.7rem, 6vw, 2.1rem); }
+  h2 { font-size: clamp(1.3rem, 4.5vw, 1.7rem); }
+
+  /* ---------- CARDS & GRIDS ---------- */
+  .grid { gap: 18px; }
+  .card-body { padding: 22px; }
+  .card-body h3 { font-size: 1.15rem; }
+  .attraction-card { min-height: 200px; }
+  .attraction-card img { height: 200px; }
+  .attraction-label { padding: 14px 14px 12px; }
+  .attraction-label strong { font-size: 1rem; }
+  .attraction-label span { font-size: 0.82rem; }
+
+  /* ---------- BUTTONS ---------- */
+  .btn { padding: 12px 22px; font-size: 0.98rem; }
+  .hero-buttons { flex-direction: column; width: 100%; }
+  .hero-buttons .btn { width: 100%; }
+}
+
+/* ============================================================
+   EXTRA SMALL — ≤ 520px
+   ============================================================ */
+@media (max-width: 520px) {
+
+  .topbar-links {
+    font-size: 0.75rem;
+    gap: 4px 10px;
+  }
+  .topbar-inner { padding: 7px 12px; }
+
+  .nav-wrap { padding: 9px 14px; }
+  .nav-logo img { height: 36px; }
+
+  .cinema { min-height: 72vh; }
+  .cinema-inner { padding: 18px 16px 88px; }
+  .cinema-title { font-size: clamp(2rem, 12vw, 2.6rem); }
+  .cinema-sub { font-size: 0.96rem; margin-bottom: 22px; }
+  .cinema-cta .btn { padding: 14px 20px; font-size: 0.98rem; }
+
+  .feature-strip-inner { padding: 20px 16px; gap: 16px; }
+  .feature-icon { width: 42px; height: 42px; font-size: 1.15rem; }
+  .feature-text { font-size: 0.96rem; }
+
+  .section { padding: 40px 0; }
+  .section-head { margin-bottom: 24px; }
+  .card-body { padding: 20px; }
+  .attraction-card { min-height: 240px; }
+  .attraction-card img { height: 240px; }
+
+  .wa-float { bottom: 14px; right: 14px; padding: 11px; }
+  .wa-float svg { width: 22px; height: 22px; }
+}
+
+/* ============================================================
+   EXTRA WIDE / DESKTOP — keep cinematic hero balanced
+   ============================================================ */
+@media (min-width: 1025px) {
+  .cinema-inner {
+    padding: 0 var(--gutter) 120px;
+  }
+}
